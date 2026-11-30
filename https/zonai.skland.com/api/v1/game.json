@@ -1,7 +1,7 @@
 {
   "code": 0,
   "message": "OK",
-  "timestamp": "1795991320",
+  "timestamp": "1796050511",
   "data": {
     "list": [
       {
@@ -172,7 +172,47 @@
               4
             ],
             "defaultSortType": 2,
-            "contentCategories": [],
+            "contentCategories": [
+              {
+                "id": 1,
+                "name": "资讯",
+                "icon": {
+                  "id": "",
+                  "url": "https://bbs.hycdn.cn/image/2026/11/26/0612d660c44c6688be8bd818964f5951.png",
+                  "width": 100,
+                  "height": 100,
+                  "size": 730,
+                  "format": "png",
+                  "darkModeUrl": "https://bbs.hycdn.cn/image/2026/11/26/b2f9a4c1ad1aecc83a36652a404d7ad5.png"
+                }
+              },
+              {
+                "id": 2,
+                "name": "活动",
+                "icon": {
+                  "id": "",
+                  "url": "https://bbs.hycdn.cn/image/2026/11/26/1292f38aa0e44ecee91fedd55e33d8e5.png",
+                  "width": 100,
+                  "height": 100,
+                  "size": 988,
+                  "format": "png",
+                  "darkModeUrl": "https://bbs.hycdn.cn/image/2026/11/26/dbbfe674d389728413360136af9d760d.png"
+                }
+              },
+              {
+                "id": 3,
+                "name": "公告",
+                "icon": {
+                  "id": "",
+                  "url": "https://bbs.hycdn.cn/image/2026/11/26/e90ac842576680b5d524e94305d12a32.png",
+                  "width": 100,
+                  "height": 100,
+                  "size": 961,
+                  "format": "png",
+                  "darkModeUrl": "https://bbs.hycdn.cn/image/2026/11/26/06e4c7959d910a299ac9ea1ee43fd3b6.png"
+                }
+              }
+            ],
             "bannerOnOff": 0,
             "headlineOnOff": 0,
             "billboardOnOff": 0
@@ -1439,7 +1479,47 @@
               4
             ],
             "defaultSortType": 2,
-            "contentCategories": [],
+            "contentCategories": [
+              {
+                "id": 7,
+                "name": "资讯",
+                "icon": {
+                  "id": "",
+                  "url": "https://bbs.hycdn.cn/image/2026/11/26/0412f526d1847427df9f340377e7930e.png",
+                  "width": 100,
+                  "height": 100,
+                  "size": 730,
+                  "format": "png",
+                  "darkModeUrl": "https://bbs.hycdn.cn/image/2026/11/26/32f49c9f3763bc1cbd78fbf3c00ddf64.png"
+                }
+              },
+              {
+                "id": 8,
+                "name": "活动",
+                "icon": {
+                  "id": "",
+                  "url": "https://bbs.hycdn.cn/image/2026/11/26/895ade548d77eb2df14fdbc19b74eb10.png",
+                  "width": 100,
+                  "height": 100,
+                  "size": 988,
+                  "format": "png",
+                  "darkModeUrl": "https://bbs.hycdn.cn/image/2026/11/26/8f716ac581d4122520a49789c5fc5ae7.png"
+                }
+              },
+              {
+                "id": 9,
+                "name": "公告",
+                "icon": {
+                  "id": "",
+                  "url": "https://bbs.hycdn.cn/image/2026/11/26/4015f3b0f9ecf8be69a3e82d2e491c9c.png",
+                  "width": 100,
+                  "height": 100,
+                  "size": 961,
+                  "format": "png",
+                  "darkModeUrl": "https://bbs.hycdn.cn/image/2026/11/26/c5c8d23fb196f07c700919b415c2bd94.png"
+                }
+              }
+            ],
             "bannerOnOff": 0,
             "headlineOnOff": 0,
             "billboardOnOff": 0
@@ -2260,7 +2340,21 @@
               4
             ],
             "defaultSortType": 2,
-            "contentCategories": [],
+            "contentCategories": [
+              {
+                "id": 10,
+                "name": "资讯",
+                "icon": {
+                  "id": "",
+                  "url": "https://bbs.hycdn.cn/image/2026/11/26/e633f97269912cae0040e70fbba781fb.png",
+                  "width": 100,
+                  "height": 100,
+                  "size": 730,
+                  "format": "png",
+                  "darkModeUrl": "https://bbs.hycdn.cn/image/2026/11/26/7ff7da73a980c6a50fe17326ebc7bec1.png"
+                }
+              }
+            ],
             "bannerOnOff": 0,
             "headlineOnOff": 0,
             "billboardOnOff": 0
