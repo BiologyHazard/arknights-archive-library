@@ -7681,5 +7681,45 @@
       "act46side_09_rep",
       "act46side_10_rep"
     ]
+  },
+  {
+    "zoneId": "act56side_zone1",
+    "zoneIndex": 1121,
+    "type": "ACTIVITY",
+    "subType": null,
+    "zoneName": "星星不愿入睡",
+    "zoneName_i18n": {
+      "en": "星星不愿入睡",
+      "ja": "星星不愿入睡",
+      "ko": "星星不愿入睡",
+      "zh": "星星不愿入睡"
+    },
+    "existence": {
+      "CN": {
+        "exist": true,
+        "openTime": 1796184000000,
+        "closeTime": 1797364800000
+      },
+      "JP": {
+        "exist": false
+      },
+      "KR": {
+        "exist": false
+      },
+      "US": {
+        "exist": false
+      }
+    },
+    "background": null,
+    "stages": [
+      "act56side_01",
+      "act56side_02",
+      "act56side_03",
+      "act56side_04",
+      "act56side_05",
+      "act56side_06",
+      "act56side_07",
+      "act56side_08"
+    ]
   }
 ]

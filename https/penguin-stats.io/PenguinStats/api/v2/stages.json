@@ -125258,89 +125258,7 @@
         "exist": false
       }
     },
-    "minClearTime": 159000,
-    "recognitionOnly": [
-      "act46side_token_detector_rep_1"
-    ],
-    "dropInfos": [
-      {
-        "itemId": "30011",
-        "dropType": "NORMAL_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 5
-        }
-      },
-      {
-        "itemId": "30061",
-        "dropType": "NORMAL_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 5
-        }
-      },
-      {
-        "itemId": "30031",
-        "dropType": "NORMAL_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 5
-        }
-      },
-      {
-        "itemId": "30021",
-        "dropType": "NORMAL_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 5
-        }
-      },
-      {
-        "itemId": "30041",
-        "dropType": "NORMAL_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 5
-        }
-      },
-      {
-        "itemId": "30051",
-        "dropType": "NORMAL_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 5
-        }
-      },
-      {
-        "itemId": "furni",
-        "dropType": "FURNITURE",
-        "bounds": {
-          "lower": 0,
-          "upper": 1
-        }
-      },
-      {
-        "dropType": "NORMAL_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 6
-        }
-      },
-      {
-        "dropType": "SPECIAL_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 0
-        }
-      },
-      {
-        "dropType": "EXTRA_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 0
-        }
-      }
-    ]
+    "minClearTime": 159000
   },
   {
     "stageId": "act46side_02_rep",
@@ -125370,89 +125288,7 @@
         "exist": false
       }
     },
-    "minClearTime": 132000,
-    "recognitionOnly": [
-      "act46side_token_detector_rep_1"
-    ],
-    "dropInfos": [
-      {
-        "itemId": "30011",
-        "dropType": "NORMAL_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 5
-        }
-      },
-      {
-        "itemId": "30061",
-        "dropType": "NORMAL_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 5
-        }
-      },
-      {
-        "itemId": "30031",
-        "dropType": "NORMAL_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 5
-        }
-      },
-      {
-        "itemId": "30021",
-        "dropType": "NORMAL_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 5
-        }
-      },
-      {
-        "itemId": "30041",
-        "dropType": "NORMAL_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 5
-        }
-      },
-      {
-        "itemId": "30051",
-        "dropType": "NORMAL_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 5
-        }
-      },
-      {
-        "itemId": "furni",
-        "dropType": "FURNITURE",
-        "bounds": {
-          "lower": 0,
-          "upper": 1
-        }
-      },
-      {
-        "dropType": "NORMAL_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 6
-        }
-      },
-      {
-        "dropType": "SPECIAL_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 0
-        }
-      },
-      {
-        "dropType": "EXTRA_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 0
-        }
-      }
-    ]
+    "minClearTime": 132000
   },
   {
     "stageId": "act46side_03_rep",
@@ -125482,9 +125318,249 @@
         "exist": false
       }
     },
-    "minClearTime": 195000,
+    "minClearTime": 195000
+  },
+  {
+    "stageId": "act46side_04_rep",
+    "zoneId": "act46sre_zone1",
+    "stageType": "ACTIVITY",
+    "code": "OS-4",
+    "code_i18n": {
+      "en": "OS-4",
+      "ja": "OS-4",
+      "ko": "OS-4",
+      "zh": "OS-4"
+    },
+    "apCost": 12,
+    "existence": {
+      "CN": {
+        "exist": true,
+        "openTime": 1795291200000,
+        "closeTime": 1796155200000
+      },
+      "JP": {
+        "exist": false
+      },
+      "KR": {
+        "exist": false
+      },
+      "US": {
+        "exist": false
+      }
+    },
+    "minClearTime": 128000
+  },
+  {
+    "stageId": "act46side_05_rep",
+    "zoneId": "act46sre_zone1",
+    "stageType": "ACTIVITY",
+    "code": "OS-5",
+    "code_i18n": {
+      "en": "OS-5",
+      "ja": "OS-5",
+      "ko": "OS-5",
+      "zh": "OS-5"
+    },
+    "apCost": 12,
+    "existence": {
+      "CN": {
+        "exist": true,
+        "openTime": 1795291200000,
+        "closeTime": 1796155200000
+      },
+      "JP": {
+        "exist": false
+      },
+      "KR": {
+        "exist": false
+      },
+      "US": {
+        "exist": false
+      }
+    },
+    "minClearTime": 205000
+  },
+  {
+    "stageId": "act46side_06_rep",
+    "zoneId": "act46sre_zone1",
+    "stageType": "ACTIVITY",
+    "code": "OS-6",
+    "code_i18n": {
+      "en": "OS-6",
+      "ja": "OS-6",
+      "ko": "OS-6",
+      "zh": "OS-6"
+    },
+    "apCost": 12,
+    "existence": {
+      "CN": {
+        "exist": true,
+        "openTime": 1795291200000,
+        "closeTime": 1796155200000
+      },
+      "JP": {
+        "exist": false
+      },
+      "KR": {
+        "exist": false
+      },
+      "US": {
+        "exist": false
+      }
+    },
+    "minClearTime": 114000
+  },
+  {
+    "stageId": "act46side_07_rep",
+    "zoneId": "act46sre_zone1",
+    "stageType": "ACTIVITY",
+    "code": "OS-7",
+    "code_i18n": {
+      "en": "OS-7",
+      "ja": "OS-7",
+      "ko": "OS-7",
+      "zh": "OS-7"
+    },
+    "apCost": 21,
+    "existence": {
+      "CN": {
+        "exist": true,
+        "openTime": 1795291200000,
+        "closeTime": 1796155200000
+      },
+      "JP": {
+        "exist": false
+      },
+      "KR": {
+        "exist": false
+      },
+      "US": {
+        "exist": false
+      }
+    },
+    "minClearTime": 160000
+  },
+  {
+    "stageId": "act46side_08_rep",
+    "zoneId": "act46sre_zone1",
+    "stageType": "ACTIVITY",
+    "code": "OS-8",
+    "code_i18n": {
+      "en": "OS-8",
+      "ja": "OS-8",
+      "ko": "OS-8",
+      "zh": "OS-8"
+    },
+    "apCost": 21,
+    "existence": {
+      "CN": {
+        "exist": true,
+        "openTime": 1795291200000,
+        "closeTime": 1796155200000
+      },
+      "JP": {
+        "exist": false
+      },
+      "KR": {
+        "exist": false
+      },
+      "US": {
+        "exist": false
+      }
+    },
+    "minClearTime": 208000
+  },
+  {
+    "stageId": "act46side_09_rep",
+    "zoneId": "act46sre_zone1",
+    "stageType": "ACTIVITY",
+    "code": "OS-9",
+    "code_i18n": {
+      "en": "OS-9",
+      "ja": "OS-9",
+      "ko": "OS-9",
+      "zh": "OS-9"
+    },
+    "apCost": 21,
+    "existence": {
+      "CN": {
+        "exist": true,
+        "openTime": 1795291200000,
+        "closeTime": 1796155200000
+      },
+      "JP": {
+        "exist": false
+      },
+      "KR": {
+        "exist": false
+      },
+      "US": {
+        "exist": false
+      }
+    },
+    "minClearTime": 195000
+  },
+  {
+    "stageId": "act46side_10_rep",
+    "zoneId": "act46sre_zone1",
+    "stageType": "ACTIVITY",
+    "code": "OS-10",
+    "code_i18n": {
+      "en": "OS-10",
+      "ja": "OS-10",
+      "ko": "OS-10",
+      "zh": "OS-10"
+    },
+    "apCost": 10,
+    "existence": {
+      "CN": {
+        "exist": true,
+        "openTime": 1795291200000,
+        "closeTime": 1796155200000
+      },
+      "JP": {
+        "exist": false
+      },
+      "KR": {
+        "exist": false
+      },
+      "US": {
+        "exist": false
+      }
+    },
+    "minClearTime": 179000
+  },
+  {
+    "stageId": "act56side_01",
+    "zoneId": "act56side_zone1",
+    "stageType": "ACTIVITY",
+    "code": "DS-1",
+    "code_i18n": {
+      "en": "DS-1",
+      "ja": "DS-1",
+      "ko": "DS-1",
+      "zh": "DS-1"
+    },
+    "apCost": 9,
+    "existence": {
+      "CN": {
+        "exist": true,
+        "openTime": 1796184000000,
+        "closeTime": 1797364800000
+      },
+      "JP": {
+        "exist": false
+      },
+      "KR": {
+        "exist": false
+      },
+      "US": {
+        "exist": false
+      }
+    },
+    "minClearTime": 104000,
     "recognitionOnly": [
-      "act46side_token_detector_rep_1"
+      "act56side_token_gift"
     ],
     "dropInfos": [
       {
@@ -125567,22 +125643,22 @@
     ]
   },
   {
-    "stageId": "act46side_04_rep",
-    "zoneId": "act46sre_zone1",
+    "stageId": "act56side_02",
+    "zoneId": "act56side_zone1",
     "stageType": "ACTIVITY",
-    "code": "OS-4",
+    "code": "DS-2",
     "code_i18n": {
-      "en": "OS-4",
-      "ja": "OS-4",
-      "ko": "OS-4",
-      "zh": "OS-4"
+      "en": "DS-2",
+      "ja": "DS-2",
+      "ko": "DS-2",
+      "zh": "DS-2"
     },
-    "apCost": 12,
+    "apCost": 9,
     "existence": {
       "CN": {
         "exist": true,
-        "openTime": 1795291200000,
-        "closeTime": 1796155200000
+        "openTime": 1796184000000,
+        "closeTime": 1797364800000
       },
       "JP": {
         "exist": false
@@ -125594,17 +125670,129 @@
         "exist": false
       }
     },
-    "minClearTime": 128000,
+    "minClearTime": 129000,
     "recognitionOnly": [
-      "act46side_token_detector_rep_1"
+      "act56side_token_gift"
     ],
     "dropInfos": [
       {
-        "itemId": "30012",
+        "itemId": "30011",
         "dropType": "NORMAL_DROP",
         "bounds": {
-          "lower": 1,
+          "lower": 0,
           "upper": 5
+        }
+      },
+      {
+        "itemId": "30061",
+        "dropType": "NORMAL_DROP",
+        "bounds": {
+          "lower": 0,
+          "upper": 5
+        }
+      },
+      {
+        "itemId": "30031",
+        "dropType": "NORMAL_DROP",
+        "bounds": {
+          "lower": 0,
+          "upper": 5
+        }
+      },
+      {
+        "itemId": "30021",
+        "dropType": "NORMAL_DROP",
+        "bounds": {
+          "lower": 0,
+          "upper": 5
+        }
+      },
+      {
+        "itemId": "30041",
+        "dropType": "NORMAL_DROP",
+        "bounds": {
+          "lower": 0,
+          "upper": 5
+        }
+      },
+      {
+        "itemId": "30051",
+        "dropType": "NORMAL_DROP",
+        "bounds": {
+          "lower": 0,
+          "upper": 5
+        }
+      },
+      {
+        "itemId": "furni",
+        "dropType": "FURNITURE",
+        "bounds": {
+          "lower": 0,
+          "upper": 1
+        }
+      },
+      {
+        "dropType": "NORMAL_DROP",
+        "bounds": {
+          "lower": 0,
+          "upper": 6
+        }
+      },
+      {
+        "dropType": "SPECIAL_DROP",
+        "bounds": {
+          "lower": 0,
+          "upper": 0
+        }
+      },
+      {
+        "dropType": "EXTRA_DROP",
+        "bounds": {
+          "lower": 0,
+          "upper": 0
+        }
+      }
+    ]
+  },
+  {
+    "stageId": "act56side_03",
+    "zoneId": "act56side_zone1",
+    "stageType": "ACTIVITY",
+    "code": "DS-3",
+    "code_i18n": {
+      "en": "DS-3",
+      "ja": "DS-3",
+      "ko": "DS-3",
+      "zh": "DS-3"
+    },
+    "apCost": 12,
+    "existence": {
+      "CN": {
+        "exist": true,
+        "openTime": 1796184000000,
+        "closeTime": 1797364800000
+      },
+      "JP": {
+        "exist": false
+      },
+      "KR": {
+        "exist": false
+      },
+      "US": {
+        "exist": false
+      }
+    },
+    "minClearTime": 180000,
+    "recognitionOnly": [
+      "act56side_token_gift"
+    ],
+    "dropInfos": [
+      {
+        "itemId": "30032",
+        "dropType": "NORMAL_DROP",
+        "bounds": {
+          "lower": 0,
+          "upper": 3
         }
       },
       {
@@ -125626,7 +125814,7 @@
       {
         "dropType": "NORMAL_DROP",
         "bounds": {
-          "lower": 1,
+          "lower": 0,
           "upper": 2
         }
       },
@@ -125647,22 +125835,22 @@
     ]
   },
   {
-    "stageId": "act46side_05_rep",
-    "zoneId": "act46sre_zone1",
+    "stageId": "act56side_04",
+    "zoneId": "act56side_zone1",
     "stageType": "ACTIVITY",
-    "code": "OS-5",
+    "code": "DS-4",
     "code_i18n": {
-      "en": "OS-5",
-      "ja": "OS-5",
-      "ko": "OS-5",
-      "zh": "OS-5"
+      "en": "DS-4",
+      "ja": "DS-4",
+      "ko": "DS-4",
+      "zh": "DS-4"
     },
     "apCost": 12,
     "existence": {
       "CN": {
         "exist": true,
-        "openTime": 1795291200000,
-        "closeTime": 1796155200000
+        "openTime": 1796184000000,
+        "closeTime": 1797364800000
       },
       "JP": {
         "exist": false
@@ -125674,16 +125862,16 @@
         "exist": false
       }
     },
-    "minClearTime": 205000,
+    "minClearTime": 123000,
     "recognitionOnly": [
-      "act46side_token_detector_rep_1"
+      "act56side_token_gift"
     ],
     "dropInfos": [
       {
         "itemId": "30032",
         "dropType": "NORMAL_DROP",
         "bounds": {
-          "lower": 0,
+          "lower": 1,
           "upper": 3
         }
       },
@@ -125691,7 +125879,7 @@
         "itemId": "30022",
         "dropType": "NORMAL_DROP",
         "bounds": {
-          "lower": 1,
+          "lower": 0,
           "upper": 3
         }
       },
@@ -125727,22 +125915,22 @@
     ]
   },
   {
-    "stageId": "act46side_06_rep",
-    "zoneId": "act46sre_zone1",
+    "stageId": "act56side_05",
+    "zoneId": "act56side_zone1",
     "stageType": "ACTIVITY",
-    "code": "OS-6",
+    "code": "DS-5",
     "code_i18n": {
-      "en": "OS-6",
-      "ja": "OS-6",
-      "ko": "OS-6",
-      "zh": "OS-6"
+      "en": "DS-5",
+      "ja": "DS-5",
+      "ko": "DS-5",
+      "zh": "DS-5"
     },
     "apCost": 12,
     "existence": {
       "CN": {
         "exist": true,
-        "openTime": 1795291200000,
-        "closeTime": 1796155200000
+        "openTime": 1796184000000,
+        "closeTime": 1797364800000
       },
       "JP": {
         "exist": false
@@ -125754,13 +125942,13 @@
         "exist": false
       }
     },
-    "minClearTime": 114000,
+    "minClearTime": 125000,
     "recognitionOnly": [
-      "act46side_token_detector_rep_1"
+      "act56side_token_gift"
     ],
     "dropInfos": [
       {
-        "itemId": "30062",
+        "itemId": "30042",
         "dropType": "NORMAL_DROP",
         "bounds": {
           "lower": 0,
@@ -125807,22 +125995,22 @@
     ]
   },
   {
-    "stageId": "act46side_07_rep",
-    "zoneId": "act46sre_zone1",
+    "stageId": "act56side_06",
+    "zoneId": "act56side_zone1",
     "stageType": "ACTIVITY",
-    "code": "OS-7",
+    "code": "DS-6",
     "code_i18n": {
-      "en": "OS-7",
-      "ja": "OS-7",
-      "ko": "OS-7",
-      "zh": "OS-7"
+      "en": "DS-6",
+      "ja": "DS-6",
+      "ko": "DS-6",
+      "zh": "DS-6"
     },
     "apCost": 21,
     "existence": {
       "CN": {
         "exist": true,
-        "openTime": 1795291200000,
-        "closeTime": 1796155200000
+        "openTime": 1796184000000,
+        "closeTime": 1797364800000
       },
       "JP": {
         "exist": false
@@ -125834,13 +126022,13 @@
         "exist": false
       }
     },
-    "minClearTime": 160000,
+    "minClearTime": 157000,
     "recognitionOnly": [
-      "act46side_token_detector_rep_1"
+      "act56side_token_gift"
     ],
     "dropInfos": [
       {
-        "itemId": "30023",
+        "itemId": "30053",
         "dropType": "NORMAL_DROP",
         "bounds": {
           "lower": 0,
@@ -125879,166 +126067,22 @@
     ]
   },
   {
-    "stageId": "act46side_08_rep",
-    "zoneId": "act46sre_zone1",
+    "stageId": "act56side_07",
+    "zoneId": "act56side_zone1",
     "stageType": "ACTIVITY",
-    "code": "OS-8",
+    "code": "DS-7",
     "code_i18n": {
-      "en": "OS-8",
-      "ja": "OS-8",
-      "ko": "OS-8",
-      "zh": "OS-8"
+      "en": "DS-7",
+      "ja": "DS-7",
+      "ko": "DS-7",
+      "zh": "DS-7"
     },
     "apCost": 21,
     "existence": {
       "CN": {
         "exist": true,
-        "openTime": 1795291200000,
-        "closeTime": 1796155200000
-      },
-      "JP": {
-        "exist": false
-      },
-      "KR": {
-        "exist": false
-      },
-      "US": {
-        "exist": false
-      }
-    },
-    "minClearTime": 208000,
-    "recognitionOnly": [
-      "act46side_token_detector_rep_1"
-    ],
-    "dropInfos": [
-      {
-        "itemId": "30103",
-        "dropType": "NORMAL_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 1
-        }
-      },
-      {
-        "itemId": "furni",
-        "dropType": "FURNITURE",
-        "bounds": {
-          "lower": 0,
-          "upper": 1
-        }
-      },
-      {
-        "dropType": "NORMAL_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 1
-        }
-      },
-      {
-        "dropType": "SPECIAL_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 0
-        }
-      },
-      {
-        "dropType": "EXTRA_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 0
-        }
-      }
-    ]
-  },
-  {
-    "stageId": "act46side_09_rep",
-    "zoneId": "act46sre_zone1",
-    "stageType": "ACTIVITY",
-    "code": "OS-9",
-    "code_i18n": {
-      "en": "OS-9",
-      "ja": "OS-9",
-      "ko": "OS-9",
-      "zh": "OS-9"
-    },
-    "apCost": 21,
-    "existence": {
-      "CN": {
-        "exist": true,
-        "openTime": 1795291200000,
-        "closeTime": 1796155200000
-      },
-      "JP": {
-        "exist": false
-      },
-      "KR": {
-        "exist": false
-      },
-      "US": {
-        "exist": false
-      }
-    },
-    "minClearTime": 195000,
-    "recognitionOnly": [
-      "act46side_token_detector_rep_1"
-    ],
-    "dropInfos": [
-      {
-        "itemId": "31053",
-        "dropType": "NORMAL_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 1
-        }
-      },
-      {
-        "itemId": "furni",
-        "dropType": "FURNITURE",
-        "bounds": {
-          "lower": 0,
-          "upper": 1
-        }
-      },
-      {
-        "dropType": "NORMAL_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 1
-        }
-      },
-      {
-        "dropType": "SPECIAL_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 0
-        }
-      },
-      {
-        "dropType": "EXTRA_DROP",
-        "bounds": {
-          "lower": 0,
-          "upper": 0
-        }
-      }
-    ]
-  },
-  {
-    "stageId": "act46side_10_rep",
-    "zoneId": "act46sre_zone1",
-    "stageType": "ACTIVITY",
-    "code": "OS-10",
-    "code_i18n": {
-      "en": "OS-10",
-      "ja": "OS-10",
-      "ko": "OS-10",
-      "zh": "OS-10"
-    },
-    "apCost": 10,
-    "existence": {
-      "CN": {
-        "exist": true,
-        "openTime": 1795291200000,
-        "closeTime": 1796155200000
+        "openTime": 1796184000000,
+        "closeTime": 1797364800000
       },
       "JP": {
         "exist": false
@@ -126052,9 +126096,17 @@
     },
     "minClearTime": 179000,
     "recognitionOnly": [
-      "act46side_token_detector_rep_1"
+      "act56side_token_gift"
     ],
     "dropInfos": [
+      {
+        "itemId": "31013",
+        "dropType": "NORMAL_DROP",
+        "bounds": {
+          "lower": 0,
+          "upper": 1
+        }
+      },
       {
         "itemId": "furni",
         "dropType": "FURNITURE",
@@ -126067,7 +126119,79 @@
         "dropType": "NORMAL_DROP",
         "bounds": {
           "lower": 0,
+          "upper": 1
+        }
+      },
+      {
+        "dropType": "SPECIAL_DROP",
+        "bounds": {
+          "lower": 0,
           "upper": 0
+        }
+      },
+      {
+        "dropType": "EXTRA_DROP",
+        "bounds": {
+          "lower": 0,
+          "upper": 0
+        }
+      }
+    ]
+  },
+  {
+    "stageId": "act56side_08",
+    "zoneId": "act56side_zone1",
+    "stageType": "ACTIVITY",
+    "code": "DS-8",
+    "code_i18n": {
+      "en": "DS-8",
+      "ja": "DS-8",
+      "ko": "DS-8",
+      "zh": "DS-8"
+    },
+    "apCost": 21,
+    "existence": {
+      "CN": {
+        "exist": true,
+        "openTime": 1796184000000,
+        "closeTime": 1797364800000
+      },
+      "JP": {
+        "exist": false
+      },
+      "KR": {
+        "exist": false
+      },
+      "US": {
+        "exist": false
+      }
+    },
+    "minClearTime": 169000,
+    "recognitionOnly": [
+      "act56side_token_gift"
+    ],
+    "dropInfos": [
+      {
+        "itemId": "31093",
+        "dropType": "NORMAL_DROP",
+        "bounds": {
+          "lower": 0,
+          "upper": 1
+        }
+      },
+      {
+        "itemId": "furni",
+        "dropType": "FURNITURE",
+        "bounds": {
+          "lower": 0,
+          "upper": 1
+        }
+      },
+      {
+        "dropType": "NORMAL_DROP",
+        "bounds": {
+          "lower": 0,
+          "upper": 1
         }
       },
       {
