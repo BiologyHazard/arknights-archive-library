@@ -1,7 +1,7 @@
 {
   "code": 0,
   "message": "OK",
-  "timestamp": "1797395955",
+  "timestamp": "1797450396",
   "data": {
     "list": [
       {
@@ -565,36 +565,6 @@
             "subtitle": ""
           },
           {
-            "id": 88,
-            "gameId": 1,
-            "name": "限时任务",
-            "icon": {
-              "id": "",
-              "url": "https://bbs.hycdn.cn/image/2026/07/25/26c984d695e929405ff9c337023fe8d9.png",
-              "width": 120,
-              "height": 120,
-              "size": 4174,
-              "format": "png",
-              "darkModeUrl": "https://bbs.hycdn.cn/image/2026/09/01/530e42bf1e47fccfa6e88b344c409351.png"
-            },
-            "link": "skland://web?url=https%3A%2F%2Fact.skland.com%2Farknights%2Fcollab-mission%3Fheader%3D0%26activityId%3Dact_arknights_612988",
-            "position": 6,
-            "status": 2,
-            "startAtTs": 0,
-            "pcLink": "https://act.skland.com/arknights/collab-mission?header=0&activityId=act_arknights_612988",
-            "pcStatus": 2,
-            "redDot": {
-              "isEnabled": false,
-              "timeRange": {
-                "startAtTs": "1796183054",
-                "endAtTs": "1797364799"
-              },
-              "dotType": 0,
-              "hotText": ""
-            },
-            "subtitle": ""
-          },
-          {
             "id": 64,
             "gameId": 1,
             "name": "历程报告",
@@ -607,17 +577,17 @@
               "format": "png",
               "darkModeUrl": "https://bbs.hycdn.cn/image/2026/09/01/e0f5983e980d17c6a019b878002ed8a9.png"
             },
-            "link": "skland://web?url=https%3A%2F%2Fevent.skland.com%2Factivity%2Fak_act_report%2Fak_act_report-time%3Fheader%3D0",
+            "link": "skland://web?url=https%3A%2F%2Fevent.skland.com%2Factivity%2Fak_act_report%2Fak_act_report-stars%3Fheader%3D0",
             "position": 7,
             "status": 2,
             "startAtTs": 0,
-            "pcLink": "https://event.skland.com/activity/ak_act_report/ak_act_report-time?header=0",
+            "pcLink": "https://event.skland.com/activity/ak_act_report/ak_act_report-stars?header=0",
             "pcStatus": 2,
             "redDot": {
               "isEnabled": true,
               "timeRange": {
                 "startAtTs": "1795410480",
-                "endAtTs": "1797523199"
+                "endAtTs": "1799510399"
               },
               "dotType": 0,
               "hotText": ""
@@ -877,7 +847,7 @@
               "format": "webp",
               "darkModeUrl": "https://bbs.hycdn.cn/image/2026/09/01/15d909af27462d607d2e24a102027c88.png"
             },
-            "link": "skland://web?url=https%3A%2F%2Fpay.hypergryph.com%2Farknights%3Fsource_from%3Dskland",
+            "link": "skland://web?url=https%3A%2F%2Fpay.hypergryph.com%2Farknights%3Fview_mode%3D1%26source_from%3Dskland",
             "position": 16,
             "status": 2,
             "startAtTs": 0,
@@ -2109,7 +2079,7 @@
               "format": "png",
               "darkModeUrl": "https://bbs.hycdn.cn/image/2026/08/31/58ebb9276b030a9360ba19c2038b91eb.png"
             },
-            "link": "skland://web?url=https%3A%2F%2Fpay.hypergryph.com%2Fendfield%3Fsource_from%3Dskland",
+            "link": "skland://web?url=https%3A%2F%2Fpay.hypergryph.com%2Fendfield%3Fview_mode%3D1%26source_from%3Dskland",
             "position": 15,
             "status": 2,
             "startAtTs": 0,
