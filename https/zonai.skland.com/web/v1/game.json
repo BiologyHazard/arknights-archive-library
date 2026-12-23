@@ -1,7 +1,7 @@
 {
   "code": 0,
   "message": "OK",
-  "timestamp": "1797991051",
+  "timestamp": "1798024278",
   "data": {
     "list": [
       {
@@ -468,36 +468,6 @@
               "timeRange": {
                 "startAtTs": "1797869100",
                 "endAtTs": "1798732799"
-              },
-              "dotType": 0,
-              "hotText": ""
-            },
-            "subtitle": ""
-          },
-          {
-            "id": 79,
-            "gameId": 1,
-            "name": "活动战绩",
-            "icon": {
-              "id": "",
-              "url": "https://bbs.hycdn.cn/image/2026/05/01/937c2dbb6256a808f6b185cbd496bf60.gif",
-              "width": 120,
-              "height": 120,
-              "size": 70775,
-              "format": "gif",
-              "darkModeUrl": "https://bbs.hycdn.cn/image/2026/08/31/eca773df0f80344316d0ba7db02cadd3.gif"
-            },
-            "link": "skland://web?url=https%3A%2F%2Fwww.skland.com%2Fact%2Fak%2F5c3e0d193258-stars-dont-sleep%3Fheader%3D0",
-            "position": 3,
-            "status": 2,
-            "startAtTs": 0,
-            "pcLink": "https://www.skland.com/act/ak/5c3e0d193258-stars-dont-sleep?header=0",
-            "pcStatus": 2,
-            "redDot": {
-              "isEnabled": false,
-              "timeRange": {
-                "startAtTs": "1796184970",
-                "endAtTs": "1796745600"
               },
               "dotType": 0,
               "hotText": ""
@@ -3402,7 +3372,24 @@
       {
         "name": "版区",
         "kind": "GAME"
+      },
+      {
+        "name": "阿米娅生日直播",
+        "icon": {
+          "id": "",
+          "url": "https://bbs.hycdn.cn/image/2026/12/23/bd5fbe2d94e2d240b268befb4cd91f73.png",
+          "width": 198,
+          "height": 78,
+          "size": 1993,
+          "format": "png",
+          "darkModeUrl": ""
+        },
+        "kind": "H5",
+        "h5": {
+          "url": "https://act.skland.com/community/live?liveId=live_skland_873970&header=0"
+        }
       }
-    ]
+    ],
+    "nextRefreshAtTs": "1798034403"
   }
 }
