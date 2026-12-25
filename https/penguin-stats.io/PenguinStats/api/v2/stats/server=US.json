@@ -578,7 +578,7 @@
     },
     {
       "stageId": "pro_b_1",
-      "times": 9973
+      "times": 9987
     },
     {
       "stageId": "main_04-07",
@@ -698,7 +698,7 @@
     },
     {
       "stageId": "main_07-03",
-      "times": 2181
+      "times": 2182
     },
     {
       "stageId": "main_09-11",
@@ -1150,7 +1150,7 @@
     },
     {
       "stageId": "pro_a_1",
-      "times": 9560
+      "times": 9568
     },
     {
       "stageId": "act15side_06",
@@ -2150,7 +2150,7 @@
     },
     {
       "stageId": "wk_fly_5",
-      "times": 34618
+      "times": 34629
     },
     {
       "stageId": "act38side_08",
@@ -2414,7 +2414,7 @@
     },
     {
       "stageId": "main_01-07",
-      "times": 1740701
+      "times": 1740769
     },
     {
       "stageId": "act29side_01_rep",
@@ -2450,7 +2450,7 @@
     },
     {
       "stageId": "main_10-10",
-      "times": 5102
+      "times": 5107
     },
     {
       "stageId": "tough_10-03",
@@ -2526,7 +2526,7 @@
     },
     {
       "stageId": "wk_kc_6",
-      "times": 67765
+      "times": 67768
     },
     {
       "stageId": "act13d5_08",
@@ -2806,7 +2806,7 @@
     },
     {
       "stageId": "pro_a_2",
-      "times": 15424
+      "times": 15438
     },
     {
       "stageId": "act30side_07",
@@ -3282,7 +3282,7 @@
     },
     {
       "stageId": "pro_b_2",
-      "times": 19094
+      "times": 19098
     },
     {
       "stageId": "act33side_02",
@@ -4472,7 +4472,11 @@
   "totalStageTimes_24h": [
     {
       "stageId": "main_01-07",
-      "times": 171
+      "times": 149
+    },
+    {
+      "stageId": "main_07-03",
+      "times": 1
     },
     {
       "stageId": "main_10-10",
@@ -4480,31 +4484,43 @@
     },
     {
       "stageId": "pro_a_1",
-      "times": 14
+      "times": 20
     },
     {
       "stageId": "pro_a_2",
-      "times": 15
+      "times": 19
+    },
+    {
+      "stageId": "pro_b_1",
+      "times": 14
+    },
+    {
+      "stageId": "pro_b_2",
+      "times": 4
     },
     {
       "stageId": "pro_c_1",
-      "times": 27
+      "times": 7
     },
     {
       "stageId": "pro_c_2",
-      "times": 34
+      "times": 21
+    },
+    {
+      "stageId": "wk_fly_5",
+      "times": 11
     },
     {
       "stageId": "wk_kc_6",
-      "times": 1
+      "times": 3
     },
     {
       "stageId": "wk_melee_6",
-      "times": 2
+      "times": 1
     },
     {
       "stageId": "wk_toxic_5",
-      "times": 197
+      "times": 93
     }
   ],
   "totalItemQuantities": [
@@ -4514,7 +4530,7 @@
     },
     {
       "itemId": "30033",
-      "quantity": 30097
+      "quantity": 30098
     },
     {
       "itemId": "30013",
@@ -4522,11 +4538,11 @@
     },
     {
       "itemId": "furni",
-      "quantity": 48952
+      "quantity": 48953
     },
     {
       "itemId": "30043",
-      "quantity": 59844
+      "quantity": 59847
     },
     {
       "itemId": "30022",
@@ -4534,23 +4550,23 @@
     },
     {
       "itemId": "30061",
-      "quantity": 92901
+      "quantity": 92902
     },
     {
       "itemId": "30021",
-      "quantity": 136751
+      "quantity": 136756
     },
     {
       "itemId": "30031",
-      "quantity": 166665
+      "quantity": 166667
     },
     {
       "itemId": "30041",
-      "quantity": 109235
+      "quantity": 109245
     },
     {
       "itemId": "3003",
-      "quantity": 183507
+      "quantity": 183514
     },
     {
       "itemId": "30073",
@@ -4558,7 +4574,7 @@
     },
     {
       "itemId": "30011",
-      "quantity": 284742
+      "quantity": 284753
     },
     {
       "itemId": "30053",
@@ -4570,7 +4586,7 @@
     },
     {
       "itemId": "30051",
-      "quantity": 125137
+      "quantity": 125142
     },
     {
       "itemId": "31013",
@@ -4610,11 +4626,11 @@
     },
     {
       "itemId": "30012",
-      "quantity": 2430160
+      "quantity": 2430254
     },
     {
       "itemId": "30042",
-      "quantity": 48349
+      "quantity": 48350
     },
     {
       "itemId": "31063",
@@ -4662,7 +4678,7 @@
     },
     {
       "itemId": "3231",
-      "quantity": 4776
+      "quantity": 4779
     },
     {
       "itemId": "31034",
@@ -4694,7 +4710,7 @@
     },
     {
       "itemId": "3261",
-      "quantity": 4725
+      "quantity": 4730
     },
     {
       "itemId": "30094",
@@ -4718,7 +4734,7 @@
     },
     {
       "itemId": "3302",
-      "quantity": 54281
+      "quantity": 54298
     },
     {
       "itemId": "30074",
@@ -4730,11 +4746,11 @@
     },
     {
       "itemId": "3241",
-      "quantity": 4932
+      "quantity": 4937
     },
     {
       "itemId": "3252",
-      "quantity": 9544
+      "quantity": 9545
     },
     {
       "itemId": "3212",
@@ -4746,11 +4762,11 @@
     },
     {
       "itemId": "3301",
-      "quantity": 53201
+      "quantity": 53216
     },
     {
       "itemId": "3262",
-      "quantity": 7663
+      "quantity": 7668
     },
     {
       "itemId": "31084",
@@ -4758,7 +4774,7 @@
     },
     {
       "itemId": "3232",
-      "quantity": 7682
+      "quantity": 7691
     },
     {
       "itemId": "3211",
@@ -4778,11 +4794,11 @@
     },
     {
       "itemId": "3303",
-      "quantity": 69749
+      "quantity": 69771
     },
     {
       "itemId": "3242",
-      "quantity": 9456
+      "quantity": 9459
     },
     {
       "itemId": "3221",
@@ -4794,7 +4810,7 @@
     },
     {
       "itemId": "3251",
-      "quantity": 4969
+      "quantity": 4978
     },
     {
       "itemId": "31094",
@@ -4805,5 +4821,5 @@
       "quantity": 11348
     }
   ],
-  "totalApCost": 50680174
+  "totalApCost": 50682202
 }
