@@ -1,7 +1,7 @@
 {
   "code": 0,
   "message": "OK",
-  "timestamp": "1798683005",
+  "timestamp": "1798718203",
   "data": {
     "list": [
       {
@@ -702,6 +702,36 @@
             "status": 2,
             "startAtTs": 0,
             "pcLink": "https://www.skland.com/download?type=akToolbox",
+            "pcStatus": 2,
+            "redDot": {
+              "isEnabled": false,
+              "timeRange": {
+                "startAtTs": "0",
+                "endAtTs": "0"
+              },
+              "dotType": 0,
+              "hotText": ""
+            },
+            "subtitle": ""
+          },
+          {
+            "id": 108,
+            "gameId": 1,
+            "name": "小游戏",
+            "icon": {
+              "id": "",
+              "url": "https://bbs.hycdn.cn/image/2026/12/31/b44f6a22fab5f68de5c0d950f01d2d86.png",
+              "width": 120,
+              "height": 120,
+              "size": 13225,
+              "format": "png",
+              "darkModeUrl": "https://bbs.hycdn.cn/image/2026/12/31/a6cf930a0d58ee7b7950546c71359ae9.png"
+            },
+            "link": "skland://detail?id=6595368",
+            "position": 13,
+            "status": 2,
+            "startAtTs": 0,
+            "pcLink": "skland://detail?id=6595368",
             "pcStatus": 2,
             "redDot": {
               "isEnabled": false,
